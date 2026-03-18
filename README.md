@@ -1,4 +1,4 @@
-# 📕 Index : Récape de cours Titre Pro ASR
+# 📕 Index : Récape de cours Titre Pro AIR
 > **Centralisation des ressources par Saison**
 
 ---
@@ -31,3 +31,4 @@
 
 ## 🚀 RÉCAPITULATIF FINAL
 * [Conclusion Générale & Posture Professionnelle](Conculsion.md)
+* [CheatSheet](CheatSheet.md)
